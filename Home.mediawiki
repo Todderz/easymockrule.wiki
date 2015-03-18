@@ -7,15 +7,19 @@ Want to use a simple annotation to establish a mock using !EasyMock, and not hav
 !EasyMockRule is a JUnit Rule for annotation-driven automatic creation, injection, management and verification of !EasyMock mock objects.
 
 Instead of creating mocks, injecting them into the test subject, and managing calls to replay and verify, you can now simply use annotations like:
+
 {{{
 @NiceMock
 private SomeType aMockedThing;
 }}}
+
 and
+
 {{{
 @TestSubject
 private SomeOtherType thingThatUsesTheMock;
 }}}
+
 and then the mocks will be *automatically created, injected and verified* for each test, leaving your code free of mocking related clutter and allowing the reader to focus on the purpose of your test.
 
 Supports !EasyMock 2.5.2 and allows mocking of classes and interfaces without having to use the classextension package.
