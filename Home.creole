@@ -1,8 +1,8 @@
-*Annotations for EasyMock.*
+Annotations for EasyMock.
 
 Looking for EasyMock annotations?
 
-Want to use a simple annotation to establish a mock using !EasyMock, and not have to do any manual coding to create mocks, inject them into test subjects, and remember to verify them?
+Want to use a simple annotation to establish a mock using EasyMock, and not have to do any manual coding to create mocks, inject them into test subjects, and remember to verify them?
 
 EasyMockRule is a JUnit Rule for annotation-driven automatic creation, injection, management and verification of EasyMock mock objects.
 
