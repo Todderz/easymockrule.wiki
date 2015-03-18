@@ -20,7 +20,7 @@ and
 private SomeOtherType thingThatUsesTheMock;
 }}}
 
-and then the mocks will be *automatically created, injected and verified* for each test, leaving your code free of mocking related clutter and allowing the reader to focus on the purpose of your test.
+and then the mocks will be automatically created, injected and verified for each test, leaving your code free of mocking related clutter and allowing the reader to focus on the purpose of your test.
 
 Supports EasyMock 2.5.2 and allows mocking of classes and interfaces without having to use the classextension package.
 
@@ -33,7 +33,7 @@ Just like @Test is all you have to do to make a method behave as a test and do a
 Annotations for EasyMock. Add the jar to your pom / classpath, one line of code for the JUnit Test Rule, and a few simple annotations. Job done.
 
 
-*Greatly improved version 0.2:*
+Greatly improved version 0.2:
 
   * Better injection capabilities
   * Create your own mocks without annotations but still have them managed by EasyMockRule
